@@ -831,7 +831,8 @@ class SinkParser:
         return -1
 
     def prop(self, argstr, i, res):
-        return self.item(argstr, i, res)
+        """Parse a property (predicate) URI reference"""
+        return self.uri_ref2(argstr, i, res)
 
     def item(self, argstr, i, res):
         return self.path(argstr, i, res)
