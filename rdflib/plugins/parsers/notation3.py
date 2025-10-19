@@ -1683,7 +1683,7 @@ class Formula(object):
     def newBlankNode(self, uri=None, why=None):
         if uri is None:
             self.counter += 1
-            bn = BNode('f%sb%s' % (self.uuid, self.counter))
+            bn = BNode((self.uuid, self.counter) % 'f%sb%s')
         else:
             bn = BNode(uri.split('#').pop().replace('_', 'b'))
         return bn
