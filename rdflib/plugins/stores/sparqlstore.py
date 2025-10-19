@@ -126,7 +126,8 @@ class SPARQLStore(SPARQLConnector, Store):
         self.query_endpoint = configuration
 
     def destroy(self, configuration):
-        raise TypeError('The SPARQL store is read only')
+        """TODO: Implement this function"""
+        pass
 
     # Transactional interfaces
     def commit(self):

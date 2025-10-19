@@ -175,7 +175,7 @@ _GEN_QNAME_FOR_DT = False
 _SPACIOUS_OUTPUT = False
 
 
-class TurtleSerializer(RecursiveSerializer):
+class TurtleSerializer():
 
     short_name = "turtle"
     indentString = '    '
